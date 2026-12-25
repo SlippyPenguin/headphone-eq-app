@@ -4,6 +4,10 @@
 
 (It was called Headphone EQ.)
 
+[![Audio Harness in 26 seconds: pick your headphones, it tunes to your game, and every app has its own volume](demo.webp)](https://github.com/SlippyPenguin/headphone-eq-app/blob/main/demo.mp4)
+
+**[▶ Watch it with sound](https://github.com/SlippyPenguin/headphone-eq-app/blob/main/demo.mp4)** (26 seconds)
+
 <img src="app.png" alt="The app window: a sound curve with Music and Gaming buttons" width="300" align="right">
 
 ### [Download for Windows 11](https://github.com/SlippyPenguin/headphone-eq-app/releases/latest/download/HeadphoneEQ-Setup.exe)
